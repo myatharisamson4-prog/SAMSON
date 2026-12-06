@@ -44,6 +44,12 @@ jobs:
           p.write_text(s)
           FIX
 
+      - name: Format Dart files
+        run: dart format lib
+
+      - name: Analyze Flutter project
+        run: flutter analyze
+
       - name: Build Android APK
         run: flutter build apk --debug
 
